@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fanpage Safira</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #ffe0f1;
+      color: #333;
+    }
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      border-bottom: 2px solid #ff80bf;
+    }
+    nav a {
+      text-decoration: none;
+      color: #ff63b6;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff0482;
+    }
+    /* Hero Section */
+    .hero {
+      background: #ffe0f1;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      color: #ff63b6;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #925368;
+      margin-bottom: 30px;
+    }
+    .hero button {
+      background: #ff96cb;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #ff63b6;
+    }
+    .photos {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+    .polaroid {
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transform: rotate(-5deg);
+      width: 200px;
+    }
+    .polaroid:nth-child(2) {
+      transform: rotate(5deg);
+    }
+    .polaroid img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    /* Section Style */
+    section {
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #ff4da6;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .achievements li, .schedule li {
+      margin: 8px 0;
+    }
+    footer {
+      background: #ff80bf;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+    /* News Section */
+    .news-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+    .news-img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+    .news-text {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#news">News</a>
+    <a href="#messages">Messages</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#special">Special</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>Welcome to the Official Fanpage of Safira Dewayani!</h1>
+    <p>Dedicated to the one and only, the star of the day ✨</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Explore</button>
+
+    <div class="photos">
+      <div class="polaroid">
+        <img src="img/safira1.jpg" alt="Safira 1">
+      </div>
+      <div class="polaroid">
+        <img src="img/safira2.jpg" alt="Safira 2">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Safira</h2>
+    <div class="card">
+      <p><b>Nama Panggung:</b> Sapi</p>
+      <p><b>Tanggal Lahir:</b> 06/08/2008</p>
+      <p><b>MBTI:</b> ENFP</p>
+      <p><b>Boyfriend:</b> Caleb</p>
+      <p><b>Bestie:</b> Sasthia</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="card gallery">
+      <img src="img/safira9.jpg" alt="Foto sapi">
+      <img src="img/safira8.jpg" alt="Foto sapi">
+      <img src="img/safira7.jpg" alt="Foto sapi">
+      <img src="img/safira5.jpg" alt="Foto sapi">
+      <img src="img/safira10.jpg" alt="Foto sapi">
+      <img src="img/fotbar8.jpeg" alt="Foto sapi">
+    </div>
+  </section>
+
+  <!-- Latest News -->
+  <!-- Latest News -->
+<section id="news">
+  <h2>News</h2>
+
+  <div class="card news-item">
+    <img src="img/fotbar10.jpeg" alt="Safira Birthday" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> Hari ini, 06 September 2025 Safira Dewayani resmi berusia 17 tahun! 🎂✨ 
+      Dalam postingan Instagramnya, <b>William James</b> turut mengucapkan happy birthday pada bidadari satu ini.</p>
+    </div>
+  </div>
+
+  <div class="card news-item">
+    <img src="img/safira13.jpeg" alt="Safira Kantin" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> Safira terlihat di kantin sekolah menikmati es teh manis. Fans bilang moment ini 
+      <i>“Legendary”</i> 🕊️.</p>
+    </div>
+  </div>
+
+  <div class="card news-item">
+    <img src="img/fotbar9.jpeg" alt="Safira Jalan-jalan" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> Safira membagikan fotonya jalan-jalan dengan fans favoritnya 😝.</p>
+    </div>
+  </div>
+
+  <div class="card news-item">
+    <img src="img/safira11.jpg" alt="Safira Puisi" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> Fans menemukan foto ketika Safira menampilkan puisi terbaik di seluruh murid SMK. Rupanya sudah berbakat dari lahir!</p>
+    </div>
+  </div>
+
+  <div class="card news-item">
+    <img src="img/safira12.jpg" alt="Safira Skandal" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> SKANDAL TERBARU! Seseorang menemukan foto seorang idol papan atas, Safira memberikan pose jari tengah setelah seorang sasaeng datang memotret. 
+      Beomgyu TXT mengatakan <i>"that's my girl"</i>.</p>
+    </div>
+  </div>
+
+  <div class="card news-item">
+    <img src="img/safira6.jpg" alt="Safira Cosplay" class="news-img">
+    <div class="news-text">
+      <p><b>BREAKING:</b> Seorang fans memohon untuk mengambil foto Safira ketika dia ditemukan sedang cosplay Furina dari Genshin Impact. 
+      Fans: "Aku kira dia Furina sungguhan. Dia bahkan lebih cantik dari Furina, luar biasa."</p>
+    </div>
+  </div>
+
+</section>
+
+
+  <!-- Fan Messages -->
+  <section id="messages">
+    <h2>Fan Messages</h2>
+    <div class="card">
+      <p>Happy birthday Safira, my favorite idol. On your 17th birthday, I hope your life is filled with happiness and freedom. I hope you are no longer held back by your other fans, especially your fans in the theater club. I hope you don't get sick often anymore. I hope you don't have any more digestive problems. I hope you can find a kind man, like my brother. I wish you all the best.</p>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2> Achievements</h2>
+    <div class="card">
+      <ul class="achievements">
+        <li>Best Friend of the Year 🏅</li>
+        <li>Juara 1 bikin aku ketawa 🤭</li>
+        <li>Juara 1 gooning over Caleb</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Upcoming Schedule -->
+  <section id="schedule">
+    <h2>Upcoming Schedule</h2>
+    <div class="card">
+      <ul class="schedule">
+        <li>Pergi ke pantai</li>
+        <li>Photoshoot di pantai</li>
+        <li>Makan pizza</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Special Stage -->
+  <footer id="special">
+    <h2>Special Stage</h2>
+    <p>Hari ini panggungmu, nikmati spotlightmu.<br>
+    Happy Birthday Synk 🎂💖</p>
+  </footer>
+
+</body>
+</html>
